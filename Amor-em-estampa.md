@@ -2,11 +2,11 @@ O aplicativo do amor em estampa é voltado para auxiliar as pessoas com pequenos
 
 Paginas:
 
-[Home](Home)
-Roteiro
-Gratidão
-Paixões
-Planos
-Objetivo
-Orgulho
-Palavra do Dia
+* [Home](home)
+* [Roteiro](roteiro)
+* [Gratidão](gratidao)
+* [Paixoes](paixoes)
+* [Planos](planos)
+* [Objetivo](objetivo)
+* [Orgulho](orgulho)
+* [Palavra do dia](palavra-do-dia)
