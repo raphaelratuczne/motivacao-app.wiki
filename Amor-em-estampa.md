@@ -5,7 +5,7 @@ Paginas:
 * [Home](home)
 * [Roteiro](roteiro)
 * [Gratidão](gratidao)
-* [Paixoes](paixoes)
+* [Paixões](paixoes)
 * [Planos](planos)
 * [Objetivo](objetivo)
 * [Orgulho](orgulho)
