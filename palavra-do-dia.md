@@ -1,0 +1,1 @@
+pg palavra do dia
