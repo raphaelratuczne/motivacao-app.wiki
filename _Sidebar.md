@@ -1,5 +1,5 @@
 Paginas:
-[Amor em estampa](amor-em-estampa)
+[Amor em estampa](home)
 
 * [Entrada](entrada)
 * [Roteiro](roteiro)
