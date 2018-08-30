@@ -2,7 +2,7 @@ O aplicativo do amor em estampa é voltado para auxiliar as pessoas com pequenos
 
 Paginas:
 
-* [Home](home)
+* [Entrada](entrada)
 * [Roteiro](roteiro)
 * [Gratidão](gratidao)
 * [Paixões](paixoes)
