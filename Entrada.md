@@ -1,4 +1,4 @@
-Na pagina home deve apresentar uma frase motivacional diferente a cada dia,
+Na pagina inicial deve apresentar uma frase motivacional diferente a cada dia,
 tem um campo para adicionar o nome e um botão para salvar/avançar para a próxima pagina
 também será exibido um banner com anuncio
 
