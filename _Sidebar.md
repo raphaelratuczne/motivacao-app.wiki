@@ -1,6 +1,6 @@
 Paginas:
 
-* [Home](home)
+* [Entrada](entrada)
 * [Roteiro](roteiro)
 * [Gratidão](gratidao)
 * [Paixões](paixoes)
